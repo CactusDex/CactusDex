@@ -23,7 +23,7 @@ I design, implement, test and maintain software products, using AI-assisted deve
 | [Safe C: Cleaner](https://github.com/CactusDex/Safe-C-Cleaner) | Windows utility | Public release v0.6.0 |
 | [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | Satellite visualization | Research prototype |
 | DSharffVPN | VPN service | Previously operational, discontinued |
-| Schedule Display | Educational automation | Previous prototype |
+| SKP Schedule | Educational automation | Operational |
 
 **[Explore the portfolio and case studies](https://github.com/CactusDex/Portfolio)**
 
