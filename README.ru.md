@@ -1,64 +1,50 @@
 <div align="center">
 
-![CACTUSDEX — SOFTWARE / SYSTEMS / INFRASTRUCTURE](assets/banner.svg)
+![CactusDex — Software Engineering](assets/banner.svg)
 
-### Разработчик программного обеспечения · Техническое руководство
+### Разработчик ПО · Технический руководитель
 
-**Веб-продукты · Автоматизация · Настольное ПО · Серверная инфраструктура**
+**Веб-приложения · Автоматизация · Системное ПО · Инфраструктура**
 
-**Русский** · [English](README.en.md)
-
-**[Портфолио и кейсы](https://github.com/CactusDex/Portfolio/blob/main/README.md)** · **[Услуги](https://github.com/CactusDex/Portfolio/blob/main/SERVICES.md)**
+[Портфолио](https://github.com/CactusDex/Portfolio) · [Услуги](https://github.com/CactusDex/Portfolio/blob/main/SERVICES.md) · [English](README.en.md)
 
 </div>
 
----
+## Реализованные продукты
 
-## Продукты, которые работают
+| Проект | Решение | Ссылка |
+|---|---|---|
+| **СКП — электронное расписание** | Импорт и обработка Excel, веб-расписание, информационные стенды | [Открыть сайт](https://skp-rasp.ru/site) |
+| **PROJECT EVENT AGENCY** | Сайт мероприятий, инфраструктура и процессы выпуска версий | [Открыть сайт](https://projecteventagency.ru/) |
+| **Safe C: Cleaner** | Windows-приложение для анализа диска и управляемой очистки | [Релиз v0.6.0](https://github.com/CactusDex/Safe-C-Cleaner/releases/tag/v0.6.0) |
 
-| Проект | Что решает | Результат |
-|:---|:---|:---|
-| **[СКП — электронное расписание](https://skp-rasp.ru/site)** | Обработка Excel-расписаний и публикация данных в веб-интерфейсе и на информационных стендах | **[Открыть систему](https://skp-rasp.ru/site)** |
-| **[PROJECT EVENT AGENCY](https://projecteventagency.ru/)** | Публичная платформа мероприятий: афиша, информация о событиях и переходы к билетам | **[Открыть сайт](https://projecteventagency.ru/)** |
-| **[Safe C: Cleaner](https://github.com/CactusDex/Safe-C-Cleaner)** | Анализ дискового пространства и управляемая очистка Windows | **[Релиз v0.6.0](https://github.com/CactusDex/Safe-C-Cleaner/releases/tag/v0.6.0)** |
+## Другие проекты
 
-Подробности реализации, ограничения и мой вклад: **[кейсы проектов](https://github.com/CactusDex/Portfolio)**.
+| Проект | Направление | Статус |
+|---|---|---|
+| [PROJECT CONTROL](https://github.com/CactusDex/Portfolio/blob/main/cases/project-control.md) | Административная платформа для мероприятий | В разработке |
+| [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | 3D-визуализация спутников, орбитальная механика, SGP4 | Исследовательский прототип |
+| [DSharffVPN](https://github.com/CactusDex/Portfolio/blob/main/cases/dsharff.md) | VPN-сервис, управление доступом, серверная инфраструктура | Работал ранее · закрыт |
 
-## Разработка и исследования
-
-| Проект | Задача | Состояние |
-|:---|:---|:---|
-| **[PROJECT CONTROL](https://github.com/CactusDex/Portfolio/blob/main/cases/project-control.md)** | Административная платформа для процессов организации мероприятий | В разработке · закрытый код |
-| **[SatGeoTracker](https://github.com/CactusDex/SatGeoTracker)** | Трёхмерная визуализация спутников, расчёт орбит и пролётов | Исследовательский прототип · открытый код |
-| **[DSharffVPN](https://github.com/CactusDex/Portfolio/blob/main/cases/dsharff.md)** | Сетевой сервис и инфраструктура управления доступом | Ранее работал · проект закрыт |
-
-## Чем могу быть полезен
-
-**Разработка:** веб-сайты и приложения, серверные API, административные панели, обработка данных, автоматизация, настольные утилиты.
-
-**Инженерия:** архитектура, базы данных, интеграции, CI/CD, Linux, Nginx, развёртывание и техническое сопровождение.
-
-**Организация разработки:** постановка задач, разделение модулей, Git-workflow, проверки, ревью и выпуск версий. Применяю AI-инструменты в разработке с обязательной проверкой результата.
-
-**Опыт с внутренним корпоративным ПО:** участие в реализации и проверке интерактивных учебных решений, интеграционных сценариях и подготовке SCORM-пакетов. Детали закрытого проекта не раскрываются.
-
-[Полный перечень услуг](https://github.com/CactusDex/Portfolio/blob/main/SERVICES.md) · [Технологии](https://github.com/CactusDex/Portfolio/blob/main/TECHNOLOGIES.md)
+[Подробнее о проектах и моём вкладе](https://github.com/CactusDex/Portfolio)
 
 ## Технологии
 
-`TypeScript` · `React` · `Next.js` · `Node.js` · `Python` · `FastAPI` · `PostgreSQL` · `Prisma` · `C#` · `.NET` · `WinUI 3` · `CesiumJS` · `Linux` · `Nginx` · `GitHub Actions`
+**Frontend:** TypeScript, React, Next.js, JavaScript, Vite  
+**Backend:** Node.js, Python, FastAPI, REST API  
+**Данные:** PostgreSQL, Prisma, Excel  
+**Desktop:** C#, .NET, WinUI 3  
+**Infrastructure:** Linux, Nginx, GitHub Actions, CI/CD  
+**Визуализация:** CesiumJS, satellite.js, SGP4
 
-Технологии перечислены по практическому опыту в проектах, а не как заявление об одинаковом уровне владения каждым инструментом.
+## Инженерные компетенции
 
+Разработка веб-продуктов и внутренних систем, интеграция API, автоматизация обработки данных, развёртывание и сопровождение приложений.
+
+Архитектура и техническая координация: декомпозиция задач, Git-workflow, ревью, тестирование и управление релизами. Использую AI-инструменты для ускорения разработки и проверяю результат.
+
+Опыт работы с корпоративным учебным ПО: интерактивные лабораторные сценарии, тестирование, подготовка SCORM-пакетов и интеграция с LMS.
 
 ---
 
-<div align="center">
-
-**CactusDex — проектирование, разработка, внедрение.**
-
-Для обсуждения сотрудничества: [проекты, компетенции и услуги](https://github.com/CactusDex/Portfolio).
-
-<sub>Публичные кейсы не содержат исходников закрытых продуктов и конфиденциальных материалов.</sub>
-
-</div>
+**CactusDex** · [Кейсы](https://github.com/CactusDex/Portfolio) · [Направления сотрудничества](https://github.com/CactusDex/Portfolio/blob/main/SERVICES.md)
