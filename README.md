@@ -18,12 +18,12 @@
 
 | Проект | Направление | Статус |
 |---|---|---|
-| PROJECT EVENT AGENCY | Коммерческий сайт | Эксплуатация, закрытый код |
+| [PROJECT EVENT AGENCY](https://projecteventagency.ru/) | Коммерческий сайт | Эксплуатация, закрытый код |
 | PROJECT CONTROL | Административная система | В разработке, закрытый код |
 | [Safe C: Cleaner](https://github.com/CactusDex/Safe-C-Cleaner) | Утилита Windows | Релиз v0.6.0 |
 | [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | Визуализация спутников | Исследовательский прототип |
 | DSharffVPN | VPN-сервис | Ранее работал, закрыт |
-| SKP Schedule | Автоматизация расписания | Работает |
+| [SKP Schedule](https://skp-rasp.ru/site) | Автоматизация расписания | Работает |
 
 **[Каталог кейсов](https://github.com/CactusDex/Portfolio/blob/main/README.ru.md)**
 
