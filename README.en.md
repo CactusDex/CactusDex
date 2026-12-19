@@ -27,6 +27,8 @@ I design, implement, test and maintain software products, using AI-assisted deve
 
 **[Explore the portfolio and case studies](https://github.com/CactusDex/Portfolio)**
 
+**Confidential enterprise-oriented work:** experience contributing to internal learning software, validation and SCORM-based integration. Client and internal implementation details are not disclosed.
+
 ## Technology stack
 
 - **Web:** React, Next.js, TypeScript, JavaScript, Vite
@@ -36,9 +38,6 @@ I design, implement, test and maintain software products, using AI-assisted deve
 - **Visualization:** CesiumJS, SGP4
 - **Infrastructure:** Linux, Ubuntu, Nginx, Git, GitHub Actions, CI/CD
 
-## Professional experience
-
-Industrial internship, 2026: contributed to interactive educational software design, implementation, testing and SCORM packaging. No corporate materials or source code are disclosed.
 
 ## Collaboration
 
