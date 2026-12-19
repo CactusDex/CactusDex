@@ -14,7 +14,7 @@
 
 | Проект | Решение | Ссылка |
 |---|---|---|
-| **СКП — электронное расписание** | Импорт и обработка Excel, веб-расписание, информационные стенды | [Открыть сайт](https://skp-rasp.ru/site) |
+| **СКП — электронное расписание** | Excel-парсер, административная панель, история версий, сайт и стенды | [Открыть сайт](https://skp-rasp.ru/site) |
 | **PROJECT EVENT AGENCY** | Сайт мероприятий, инфраструктура и процессы выпуска версий | [Открыть сайт](https://projecteventagency.ru/) |
 | **Safe C: Cleaner** | Windows-приложение для анализа диска и управляемой очистки | [Релиз v0.6.0](https://github.com/CactusDex/Safe-C-Cleaner/releases/tag/v0.6.0) |
 
@@ -24,7 +24,7 @@
 |---|---|---|
 | [PROJECT CONTROL](https://github.com/CactusDex/Portfolio/blob/main/cases/project-control.md) | Административная платформа для мероприятий | В разработке |
 | [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | 3D-визуализация спутников, орбитальная механика, SGP4 | Исследовательский прототип |
-| [DSharffVPN](https://github.com/CactusDex/Portfolio/blob/main/cases/dsharff.md) | VPN-сервис, управление доступом, серверная инфраструктура | Работал ранее · закрыт |
+| [DSharffVPN](https://github.com/CactusDex/Portfolio/blob/main/cases/dsharff.md) | VPN-сервис, backend, подписки, Telegram-интеграция, инфраструктура | Работал ранее · закрыт |
 
 [Подробнее о проектах и моём вкладе](https://github.com/CactusDex/Portfolio)
 
