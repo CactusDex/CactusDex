@@ -22,7 +22,7 @@
 | PROJECT CONTROL | Административная система | В разработке, закрытый код |
 | [Safe C: Cleaner](https://github.com/CactusDex/Safe-C-Cleaner) | Утилита Windows | Релиз v0.6.0 |
 | [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | Визуализация спутников | Исследовательский прототип |
-| DSharff | Сетевая архитектура | Архивный опыт |
+| DSharffVPN | VPN-сервис | Ранее работал, закрыт |
 | Schedule Display | Автоматизация расписания | Прототип |
 
 **[Каталог кейсов](https://github.com/CactusDex/Portfolio/blob/main/README.ru.md)**
