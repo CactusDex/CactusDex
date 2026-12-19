@@ -1,48 +1,50 @@
 <div align="center">
 
-![CactusDex](assets/banner.svg)
+![CactusDex — Software Engineering](assets/banner.svg)
 
 ### Software Developer · Technical Lead
 
-Full-stack applications · Developer tools · Automation · Infrastructure
+**Web applications · Automation · Desktop software · Infrastructure**
 
-English · [Русская версия](README.md)
+[Portfolio](https://github.com/CactusDex/Portfolio/blob/main/README.en.md) · [Services](https://github.com/CactusDex/Portfolio/blob/main/SERVICES.md) · [Русский](README.md)
 
 </div>
 
-## What I build
+## Delivered products
 
-I design, implement, test and maintain software products, using AI-assisted development within a controlled engineering workflow: requirements, architecture, implementation, review, validation and deployment.
+| Project | Solution | Link |
+|---|---|---|
+| **SKP Schedule** | Excel timetable processing, web schedules and information displays | [Live site](https://skp-rasp.ru/site) |
+| **PROJECT EVENT AGENCY** | Event website, infrastructure and release workflows | [Live site](https://projecteventagency.ru/) |
+| **Safe C: Cleaner** | Windows storage analysis and controlled cleanup | [v0.6.0 release](https://github.com/CactusDex/Safe-C-Cleaner/releases/tag/v0.6.0) |
 
-## Selected projects
+## Other projects
 
 | Project | Focus | Status |
 |---|---|---|
-| [PROJECT EVENT AGENCY](https://projecteventagency.ru/) | Commercial web platform | Deployed · Private source |
-| PROJECT CONTROL | Internal administration | In development · Private source |
-| [Safe C: Cleaner](https://github.com/CactusDex/Safe-C-Cleaner) | Windows utility | Public release v0.6.0 |
-| [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | Satellite visualization | Research prototype |
-| DSharffVPN | VPN service | Previously operational, discontinued |
-| [SKP Schedule](https://skp-rasp.ru/site) | Educational automation | Operational |
+| [PROJECT CONTROL](https://github.com/CactusDex/Portfolio/blob/main/cases/project-control.md) | Event administration platform | In development |
+| [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | Satellite visualization and orbital computation | Research prototype |
+| [DSharffVPN](https://github.com/CactusDex/Portfolio/blob/main/cases/dsharff.md) | VPN service and access infrastructure | Formerly operational · discontinued |
 
-**[Explore the portfolio and case studies](https://github.com/CactusDex/Portfolio)**
+[Projects and case studies](https://github.com/CactusDex/Portfolio/blob/main/README.en.md)
 
-**Confidential enterprise-oriented work:** experience contributing to internal learning software, validation and SCORM-based integration. Client and internal implementation details are not disclosed.
+## Technology
 
-## Technology stack
+**Frontend:** TypeScript, React, Next.js, JavaScript, Vite  
+**Backend:** Node.js, Python, FastAPI, REST API  
+**Data:** PostgreSQL, Prisma, Excel  
+**Desktop:** C#, .NET, WinUI 3  
+**Infrastructure:** Linux, Nginx, GitHub Actions, CI/CD  
+**Visualization:** CesiumJS, satellite.js, SGP4
 
-- **Web:** React, Next.js, TypeScript, JavaScript, Vite
-- **Backend:** Node.js, Python, FastAPI, REST APIs
-- **Data:** PostgreSQL, Prisma
-- **Desktop:** C#, .NET, WinUI 3
-- **Visualization:** CesiumJS, SGP4
-- **Infrastructure:** Linux, Ubuntu, Nginx, Git, GitHub Actions, CI/CD
+## Engineering
 
+Software architecture, web and internal systems, API integration, automation, deployment and maintenance.
 
-## Collaboration
+Technical coordination: task decomposition, Git workflows, code review, testing and release management. AI-assisted development with engineering validation.
 
-Open to commercial projects and technical partnerships: websites, applications, automation, integrations and deployment.
+Enterprise learning software experience: interactive training scenarios, testing, SCORM packaging and LMS integration.
 
-[Services](https://github.com/CactusDex/Portfolio/blob/main/SERVICES.md) · [Technology overview](https://github.com/CactusDex/Portfolio/blob/main/TECHNOLOGIES.md)
+---
 
-Business contact details will be added when approved.
+**CactusDex** · [Case studies](https://github.com/CactusDex/Portfolio/blob/main/README.en.md) · [Services](https://github.com/CactusDex/Portfolio/blob/main/SERVICES.md)
