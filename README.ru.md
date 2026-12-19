@@ -23,7 +23,7 @@
 | [Safe C: Cleaner](https://github.com/CactusDex/Safe-C-Cleaner) | Утилита Windows | Релиз v0.6.0 |
 | [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | Визуализация спутников | Исследовательский прототип |
 | DSharffVPN | VPN-сервис | Ранее работал, закрыт |
-| Schedule Display | Автоматизация расписания | Прототип |
+| SKP Schedule | Автоматизация расписания | Работает |
 
 **[Каталог кейсов](https://github.com/CactusDex/Portfolio/blob/main/README.ru.md)**
 
