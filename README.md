@@ -2,48 +2,43 @@
 
 ![CactusDex](assets/banner.svg)
 
-### Software Developer · Technical Lead
+### Разработчик ПО · Технический руководитель
 
-Full-stack applications · Developer tools · Automation · Infrastructure
+Веб-приложения · Системное ПО · Автоматизация · Инфраструктура
 
-English · [Русская версия](README.ru.md)
+Русский · [English](README.en.md)
 
 </div>
 
-## What I build
+## Чем занимаюсь
 
-I design, implement, test and maintain software products, using AI-assisted development within a controlled engineering workflow: requirements, architecture, implementation, review, validation and deployment.
+Проектирование, реализация, тестирование и сопровождение программных продуктов. Использую AI-assisted development в рамках контролируемого инженерного процесса: требования, архитектура, реализация, ревью, проверка и развёртывание.
 
-## Selected projects
+## Избранные проекты
 
-| Project | Focus | Status |
+| Проект | Направление | Статус |
 |---|---|---|
-| PROJECT EVENT AGENCY | Commercial web platform | Deployed · Private source |
-| PROJECT CONTROL | Internal administration | In development · Private source |
-| [Safe C: Cleaner](https://github.com/CactusDex/Safe-C-Cleaner) | Windows utility | Public release v0.6.0 |
-| [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | Satellite visualization | Research prototype |
-| DSharff | Network service architecture | Historical development |
-| Schedule Display | Educational automation | Previous prototype |
+| PROJECT EVENT AGENCY | Коммерческий сайт | Эксплуатация, закрытый код |
+| PROJECT CONTROL | Административная система | В разработке, закрытый код |
+| [Safe C: Cleaner](https://github.com/CactusDex/Safe-C-Cleaner) | Утилита Windows | Релиз v0.6.0 |
+| [SatGeoTracker](https://github.com/CactusDex/SatGeoTracker) | Визуализация спутников | Исследовательский прототип |
+| DSharff | Сетевая архитектура | Архивный опыт |
+| Schedule Display | Автоматизация расписания | Прототип |
 
-**[Explore the portfolio and case studies](https://github.com/CactusDex/Portfolio)**
+**[Каталог кейсов](https://github.com/CactusDex/Portfolio/blob/main/README.ru.md)**
 
-## Technology stack
+## Технологии
 
-- **Web:** React, Next.js, TypeScript, JavaScript, Vite
-- **Backend:** Node.js, Python, FastAPI, REST APIs
-- **Data:** PostgreSQL, Prisma
-- **Desktop:** C#, .NET, WinUI 3
-- **Visualization:** CesiumJS, SGP4
-- **Infrastructure:** Linux, Ubuntu, Nginx, Git, GitHub Actions, CI/CD
+React, Next.js, TypeScript, JavaScript, Vite, Node.js, Python, FastAPI, PostgreSQL, Prisma, C#, .NET, WinUI 3, CesiumJS, Linux, Ubuntu, Nginx, Git, GitHub Actions, CI/CD.
 
-## Professional experience
+## Профессиональный опыт
 
-Industrial internship, 2026: contributed to interactive educational software design, implementation, testing and SCORM packaging. No corporate materials or source code are disclosed.
+Производственная практика, 2026: участие в проектировании, разработке и тестировании интерактивного учебного ПО, подготовке SCORM-пакетов. Корпоративные материалы и исходники не публикуются.
 
-## Collaboration
+## Сотрудничество
 
-Open to commercial projects and technical partnerships: websites, applications, automation, integrations and deployment.
+Открыт к коммерческим заказам и техническому партнёрству: сайты, приложения, автоматизация, интеграции и развёртывание.
 
-[Services](https://github.com/CactusDex/Portfolio/blob/main/SERVICES.md) · [Technology overview](https://github.com/CactusDex/Portfolio/blob/main/TECHNOLOGIES.md)
+[Услуги](https://github.com/CactusDex/Portfolio/blob/main/SERVICES.md) · [Технологии](https://github.com/CactusDex/Portfolio/blob/main/TECHNOLOGIES.md)
 
-Business contact details will be added when approved.
+Рабочие контакты будут добавлены после согласования.
